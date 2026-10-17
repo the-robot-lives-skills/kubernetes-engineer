@@ -366,20 +366,20 @@ config-repo/
 
 | Task | Read These |
 |------|-----------|
-| **Helm chart authoring** | `helm-best-practices.md` |
-| **Helm refactoring** | `helm-chart-refactoring.md` |
-| **Security hardening** | `security-hardening.md` |
-| **CRD/operator design** | `crd-design.md` |
-| **Karpenter setup** | `autoscaling/karpenter.md` |
-| **KEDA setup** | `autoscaling/keda.md` |
-| **GitOps with ArgoCD** | `gitops.md` |
-| **Observability stack** | `observability.md` |
-| **Storage architecture** | `storage-patterns.md` |
-| **Networking & ingress** | `networking.md` |
-| **Cost optimization** | `cost-optimization.md` |
-| **Anti-pattern catalog** | `anti-patterns.md` |
-| **Cookbook recipes** | `cookbook/index.md` |
-| **Agent execution workflows** | `agent-playbook.claude-code.md` |
+| **Helm chart authoring** | `references/helm-best-practices.md` |
+| **Helm refactoring** | `references/helm-chart-refactoring.md` |
+| **Security hardening** | `references/security-hardening.md` |
+| **CRD/operator design** | `references/crd-design.md` |
+| **Karpenter setup** | `references/autoscaling/karpenter.md` |
+| **KEDA setup** | `references/autoscaling/keda.md` |
+| **GitOps with ArgoCD** | `references/gitops.md` |
+| **Observability stack** | `references/observability.md` |
+| **Storage architecture** | `references/storage-patterns.md` |
+| **Networking & ingress** | `references/networking.md` |
+| **Cost optimization** | `references/cost-optimization.md` |
+| **Anti-pattern catalog** | `references/anti-patterns.md` |
+| **Cookbook recipes** | `references/cookbook/index.md` |
+| **Agent execution workflows** | `references/agent-playbook.claude-code.md` |
 
 All reference paths are relative to `references/`.
 
